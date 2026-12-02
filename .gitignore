@@ -28,7 +28,4 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Notes locals (no es pugen)
-CLAUDE.md
-TODO.md
 file_system/

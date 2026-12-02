@@ -2,7 +2,7 @@
 var R = 6371000;
 var RAD = Math.PI / 180;
 // Declinacio magnetica aproximada al Pirineu (est positiva); la brujola dona rumb magnetic.
-// shortcut: constant unica per a tota la zona, canvia ~0,1 °/any; afinar amb un model (WMM) si cal.
+// Aproximacio de declinacio constant per a la zona de cobertura (~0,1 °/any de deriva).
 var DECLINATION = 1.5;
 
 // Distancia (m), azimut real (0-360) i angle d'elevacio (graus) de l'observador al cim.

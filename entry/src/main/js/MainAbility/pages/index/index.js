@@ -215,7 +215,7 @@ export default {
                 },
                 fail: function(data, code) {
                     console.info('gps fail: ' + code + ' ' + data);
-                    // shortcut: reintenta per qualsevol error excepte permis (601/602); si cal, afinar-ho amb els codis reals.
+                    // Reintenta per qualsevol error excepte manca de permis (601/602).
                     if (code === 601 || code === 602) {
                         self.gpsBusy = false;
                         self.gpsStatus = "sense permis";
